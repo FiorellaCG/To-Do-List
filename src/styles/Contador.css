@@ -1,0 +1,27 @@
+/* Anillo de progreso usando conic-gradient */
+.contador__ring{
+  --size: 64px;
+  --track: #e5e7eb;   /* gris del fondo */
+  --fill:  #16a34a;   /* verde de avance */
+  width: var(--size); height: var(--size);
+  border-radius: 50%;
+  background:
+    conic-gradient(var(--fill) calc(var(--p) * 1%), var(--track) 0);
+  display:grid; place-items:center;
+  position:relative;
+}
+
+.contador__ring::after{
+  content:"";
+  position:absolute;
+  inset:6px;                 /* grosor del anillo */
+  background:#fff;           /* color del “centro” */
+  border-radius:50%;
+}
+
+.contador__ring-num{
+  position:relative;         /* sobre el centro blanco */
+  font-weight:800;
+  font-size:1rem;
+  color:#166534;
+}

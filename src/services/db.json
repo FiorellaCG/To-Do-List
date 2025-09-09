@@ -1,0 +1,19 @@
+{
+  "tareas": [
+    {
+      "id": "aaf0",
+      "tarea": "limpiar",
+      "completada": true
+    },
+    {
+      "id": "e121",
+      "tarea": "Comprar comida",
+      "completada": true
+    },
+    {
+      "id": "a271",
+      "tarea": "Ir al mercado",
+      "completada": false
+    }
+  ]
+}

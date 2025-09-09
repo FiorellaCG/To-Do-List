@@ -1,0 +1,14 @@
+/* src/styles/Main.css */
+body {
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
